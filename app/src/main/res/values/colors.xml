@@ -4,4 +4,6 @@
     <color name="white">#FFFFFFFF</color>
     <color name="whitge">#F06868</color>
     <color name="yellow">#FFEB3B</color>
+    <color name="green_primary">#22c55e</color>
+    <color name="green_dark">#16a34a</color>
 </resources>
